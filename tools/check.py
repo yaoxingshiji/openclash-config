@@ -34,7 +34,7 @@ def check_groups(ini, sr):
             continue
         require(opts[1] == "[]REJECT", name + " empty guard")
         if name != MANUAL:
-            require(opts[2:] == ["https://www.gstatic.com/generate_204", "300,5,100"], name)
+            require(opts[2:] == ["https://www.gstatic.com/generate_204", "180,5,100"], name)
             require("interval=600,timeout=5,tolerance=100," in phone[name], name)
         require(phone[name].endswith("policy-regex-filter=" + opts[0]), name)
         regex[name] = re.compile(opts[0])

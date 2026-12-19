@@ -39,7 +39,7 @@ https://raw.githubusercontent.com/yaoxingshiji/openclash-config/main/Cash-All-Op
 - 两端共用 [精简流媒体域名表](rules/media/README.md)。共享的 AWS 地址不再被 Disney、HBO 或 Netflix 整段接走，按后续规则分流。snssdk.com 走国内，isnssdk.com 保持 TikTok。Apple 特定 CDN 主机优先，其余 akadns.net 交给漏网之鱼。crashlytics.com 归 Google。
 - 同步过滤通知节点。名称有明确方向符号（→、⇒、➜、->、=>）时按末段识别地区。无方向符号时多个地名仍可能同时命中。地区标签不验证节点出口。
 - AI 组和节点选择方式不变，保留完整 AI.list 供旧链接，生成 AI-Other.list 仅包含未被专属表覆盖的条目。升级前先确保 4 个专属列表能正常下载。
-- 更长的检测周期减少定时请求，也可能延后发现故障。保留现有 DNS、IPv6、LAN 旁路和 GEOIP 设置。
+- 手机端更长的检测周期减少定时请求，也可能延后发现故障。保留现有 DNS、IPv6、LAN 旁路和 GEOIP 设置。
 
 ## 🧭 分组怎么选
 
@@ -55,7 +55,7 @@ https://raw.githubusercontent.com/yaoxingshiji/openclash-config/main/Cash-All-Op
 - 39 个策略组：28 个业务组、11 个节点池。保留 Google、YouTube 及 ChatGPT / Copilot / Gemini / Claude 独立分组。
 - DIRECT 统一在最左侧，业务组选项顺序一致；已去掉默认代理和检测组，检测网站归入国外（fast.com 优先归 Netflix）。
 - YouTube 等流媒体先匹配，AI 使用精简名单，减少 Google 资源和公共网站被误分。
-- 自动测速使用 HTTPS，手机间隔 600 秒、路由器 300 秒、公差 100ms。它检查连通性，不能保证所有网站或流媒体都可用。
+- 自动测速使用 HTTPS，手机间隔 600 秒、路由器 180 秒、公差 100ms。它检查连通性，不能保证所有网站或流媒体都可用。
 
 **更新后检查选择：** 小火箭的国内组初始选 DIRECT，其余初始选所有-手动；已保存的选择可能被保留。原版 OpenClash 模板未配套覆写且没有历史选择时首项 DIRECT 生效，需为 Google、YouTube、ChatGPT、国外、漏网之鱼等选好代理。
 

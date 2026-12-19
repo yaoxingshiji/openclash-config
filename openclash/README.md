@@ -10,7 +10,7 @@
 https://raw.githubusercontent.com/yaoxingshiji/openclash-config/main/openclash/Defaults.ini
 ```
 
-模块仅向指定分组设置默认选择和健康检查参数，启用选择及 Fake-IP 映射缓存。检查最终 YAML 中的 `proxy-groups`，确认 27 个非国内业务组为 `default-selected: 所有-手动`，国内组首项 DIRECT，10 个测速组 `lazy: true`、`timeout: 5000`（毫秒）。300 秒间隔和 100 ms 公差由转换模板提供。旧版不支持时用下方模板。原 INI 单独安装时仍以 DIRECT 开头。
+模块仅向指定分组设置默认选择和健康检查参数，启用选择及 Fake-IP 映射缓存。检查最终 YAML 中的 `proxy-groups`，确认 27 个非国内业务组为 `default-selected: 所有-手动`，国内组首项 DIRECT，10 个测速组 `lazy: true`、`timeout: 5000`（毫秒）。180 秒间隔和 100 ms 公差由转换模板提供。旧版不支持时用下方模板。原 INI 单独安装时仍以 DIRECT 开头。
 
 ## 兼容版，免覆写
 
