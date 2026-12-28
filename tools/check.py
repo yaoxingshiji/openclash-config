@@ -137,16 +137,6 @@ def check_routes(ini, sr, cache):
     right, b = build(phone, data)
     probes = {
         "DIRECT": "nas.home.arpa nas.lan",
-        "美国-自动": (
-            "toslc.thinkorswim.com "
-+            "thinkorswim-desktop1.schwab.com "
-            "update-thinkorswim-desktop1.schwab.com "
-            "thinkorswim-desktop2.schwab.com "
-            "update-thinkorswim-desktop2.schwab.com "
-            "thinkorswim-desktop1-b.tos-prd.prd.gcp.schwabcloud.com "
-            "thinkorswim-desktop2-b.tos-prd.prd.gcp.schwabcloud.com "
-            "thinkorswim-desktop3-b.tos-prd.prd.gcp.schwabcloud.com "
-        ),
         "✨ ChatGPT": "chatgpt.com ws.chatgpt.com files.oaiusercontent.com api.openai.com cdn.workos.com chatgpt.livekit.cloud",
         "✨ Claude": "claude.ai api.anthropic.com",
         "✨ Gemini": "gemini.google.com aistudio.google.com",
