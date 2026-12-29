@@ -18,7 +18,7 @@ def check_groups(ini, sr):
     rows = groups(ini)
     names = {g[0] for g in rows}
     pools = {g[0] for g in rows if g[1] == "url-test" or g[0] == MANUAL}
-    require(len(rows) == len(names) == 39 and len(pools) == 11, "group list")
+    require(len(rows) == len(names) == 40 and len(pools) == 11, "group list")
     require(all(g in names | {"DIRECT"} for g, _ in route_pairs(ini)), "undefined route")
     portable = groups((ROOT / "openclash/AutoStart.ini").read_text(encoding="utf-8"))
     phone = dict(l.split(" = ", 1) for l in sr.split("[Proxy Group]")[1].split("[Rule]")[0].splitlines() if " = " in l)
@@ -51,7 +51,7 @@ def check_groups(ini, sr):
                 expected.add("台日新韩-自动")
         got = {g for g, p in regex.items() if p.search(label)}
         require(got == expected, (label, got, expected))
-    print("39 groups, 15 node labels OK")
+    print("40 groups, 15 node labels OK")
 
 
 def key(url):
